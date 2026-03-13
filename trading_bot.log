@@ -1,0 +1,14 @@
+2026-03-14 00:38:12,933 - INFO - Program started
+2026-03-14 00:38:13,692 - INFO - {}
+2026-03-14 00:38:23,818 - INFO - Program started
+2026-03-14 00:38:24,231 - INFO - {}
+2026-03-14 00:42:36,093 - INFO - Program started
+2026-03-14 00:42:36,398 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-14 00:43:27,193 - INFO - Program started
+2026-03-14 00:43:27,497 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-14 00:45:01,498 - INFO - Program started
+2026-03-14 00:45:01,910 - INFO - {'orderId': 12793879823, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ42a534df6913dff8f59c90', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773429301856}
+2026-03-14 00:45:24,043 - INFO - Program started
+2026-03-14 00:45:24,336 - ERROR - APIError(code=-4024): Limit price can't be lower than 67661.19.
+2026-03-14 00:46:49,183 - INFO - Program started
+2026-03-14 00:46:49,806 - INFO - {'orderId': 12793907069, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJeb5add6b01462e08ff5301', 'price': '68000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773429409877}
